@@ -2535,11 +2535,11 @@
    ]
   },
   "6": {
-   "strategy": "TE Round 3",
-   "mean_starters": 1894.4,
-   "floor_p10": 1760.0,
-   "ceiling_p90": 2267.5,
-   "top3_rate": 0.446,
+   "strategy": "Early TE",
+   "mean_starters": 1892.3,
+   "floor_p10": 1753.4,
+   "ceiling_p90": 2255.3,
+   "top3_rate": 0.435,
    "rounds": [
     {
      "round": 1,
@@ -2580,33 +2580,20 @@
      "pick": 19,
      "options": [
       {
-       "player": "Derrick Henry",
-       "pos": "RB",
-       "rate": 0.409,
-       "cond": 0.409
+       "player": "Trey McBride",
+       "pos": "TE",
+       "rate": 0.993,
+       "cond": 0.993
       },
       {
-       "player": "Kenneth Walker III",
-       "pos": "RB",
-       "rate": 0.368,
-       "cond": 0.623
-      },
-      {
-       "player": "Ashton Jeanty",
-       "pos": "RB",
-       "rate": 0.151,
-       "cond": 0.677
-      },
-      {
-       "player": "Nico Collins",
-       "pos": "WR",
-       "rate": 0.051,
-       "cond": 0.704
+       "player": "Brock Bowers",
+       "pos": "TE",
+       "rate": 0.007,
+       "cond": 1.0
       }
      ],
      "pos_mix": {
-      "RB": 0.949,
-      "WR": 0.051
+      "TE": 1.0
      }
     },
     {
@@ -2614,32 +2601,34 @@
      "pick": 30,
      "options": [
       {
-       "player": "Colston Loveland",
-       "pos": "TE",
-       "rate": 0.93,
-       "cond": 0.93
+       "player": "Chris Olave",
+       "pos": "WR",
+       "rate": 0.479,
+       "cond": 0.479
       },
       {
-       "player": "Trey McBride",
-       "pos": "TE",
-       "rate": 0.063,
-       "cond": 0.895
+       "player": "Malik Nabers",
+       "pos": "WR",
+       "rate": 0.258,
+       "cond": 0.496
       },
       {
-       "player": "Tyler Warren",
-       "pos": "TE",
-       "rate": 0.005,
-       "cond": 0.636
+       "player": "Javonte Williams",
+       "pos": "RB",
+       "rate": 0.223,
+       "cond": 0.848
       },
       {
-       "player": "Brock Bowers",
-       "pos": "TE",
-       "rate": 0.003,
-       "cond": 1.0
+       "player": "Jeremiyah Love",
+       "pos": "RB",
+       "rate": 0.016,
+       "cond": 0.4
       }
      ],
      "pos_mix": {
-      "TE": 1.0
+      "WR": 0.754,
+      "RB": 0.243,
+      "TE": 0.003
      }
     },
     {
@@ -2649,32 +2638,32 @@
       {
        "player": "D'Andre Swift",
        "pos": "RB",
-       "rate": 0.929,
-       "cond": 0.929
+       "rate": 0.924,
+       "cond": 0.924
       },
       {
        "player": "Travis Etienne Jr.",
        "pos": "RB",
-       "rate": 0.036,
-       "cond": 0.505
+       "rate": 0.035,
+       "cond": 0.465
       },
       {
        "player": "Zay Flowers",
        "pos": "WR",
-       "rate": 0.02,
-       "cond": 0.566
+       "rate": 0.017,
+       "cond": 0.41
       },
       {
-       "player": "David Montgomery",
-       "pos": "RB",
-       "rate": 0.011,
-       "cond": 0.696
+       "player": "Colston Loveland",
+       "pos": "TE",
+       "rate": 0.015,
+       "cond": 0.639
       }
      ],
      "pos_mix": {
-      "RB": 0.979,
-      "WR": 0.02,
-      "TE": 0.001
+      "RB": 0.967,
+      "WR": 0.017,
+      "TE": 0.015
      }
     },
     {
@@ -2684,32 +2673,32 @@
       {
        "player": "Mike Evans",
        "pos": "WR",
-       "rate": 0.917,
-       "cond": 0.917
+       "rate": 0.909,
+       "cond": 0.909
       },
       {
        "player": "David Montgomery",
        "pos": "RB",
-       "rate": 0.033,
-       "cond": 0.4
+       "rate": 0.037,
+       "cond": 0.409
       },
       {
        "player": "Quinshon Judkins",
        "pos": "RB",
-       "rate": 0.022,
-       "cond": 0.44
+       "rate": 0.025,
+       "cond": 0.469
       },
       {
-       "player": "Terry McLaurin",
+       "player": "Garrett Wilson",
        "pos": "WR",
        "rate": 0.009,
-       "cond": 0.31
+       "cond": 0.326
       }
      ],
      "pos_mix": {
-      "WR": 0.937,
-      "RB": 0.055,
-      "TE": 0.008
+      "WR": 0.93,
+      "RB": 0.063,
+      "TE": 0.007
      }
     },
     {
@@ -2719,32 +2708,32 @@
       {
        "player": "Parker Washington",
        "pos": "WR",
-       "rate": 0.853,
-       "cond": 0.853
+       "rate": 0.838,
+       "cond": 0.838
       },
       {
        "player": "Rome Odunze",
        "pos": "WR",
-       "rate": 0.059,
-       "cond": 0.405
+       "rate": 0.063,
+       "cond": 0.387
       },
       {
        "player": "Christian Watson",
        "pos": "WR",
-       "rate": 0.051,
-       "cond": 0.588
+       "rate": 0.05,
+       "cond": 0.503
       },
       {
        "player": "Jayden Reed",
        "pos": "WR",
-       "rate": 0.019,
-       "cond": 0.537
+       "rate": 0.024,
+       "cond": 0.486
       }
      ],
      "pos_mix": {
-      "WR": 0.993,
-      "TE": 0.004,
-      "QB": 0.003
+      "WR": 0.988,
+      "TE": 0.007,
+      "QB": 0.005
      }
     },
     {
@@ -2754,32 +2743,32 @@
       {
        "player": "Jayden Reed",
        "pos": "WR",
-       "rate": 0.973,
-       "cond": 0.973
-      },
-      {
-       "player": "Dak Prescott",
-       "pos": "QB",
-       "rate": 0.005,
-       "cond": 0.195
+       "rate": 0.967,
+       "cond": 0.967
       },
       {
        "player": "Harold Fannin Jr.",
        "pos": "TE",
-       "rate": 0.005,
-       "cond": 0.242
+       "rate": 0.01,
+       "cond": 0.306
       },
       {
        "player": "Jayden Daniels",
        "pos": "QB",
        "rate": 0.005,
-       "cond": 0.28
+       "cond": 0.235
+      },
+      {
+       "player": "Dak Prescott",
+       "pos": "QB",
+       "rate": 0.005,
+       "cond": 0.308
       }
      ],
      "pos_mix": {
-      "WR": 0.98,
+      "WR": 0.976,
       "QB": 0.013,
-      "TE": 0.007
+      "TE": 0.011
      }
     },
     {
@@ -2789,33 +2778,33 @@
       {
        "player": "Trevor Lawrence",
        "pos": "QB",
-       "rate": 0.907,
-       "cond": 0.907
+       "rate": 0.908,
+       "cond": 0.908
       },
       {
        "player": "Brock Purdy",
        "pos": "QB",
-       "rate": 0.071,
-       "cond": 0.77
+       "rate": 0.069,
+       "cond": 0.754
       },
       {
        "player": "Travis Kelce",
        "pos": "TE",
        "rate": 0.007,
-       "cond": 0.312
+       "cond": 0.324
       },
       {
        "player": "Dak Prescott",
        "pos": "QB",
        "rate": 0.005,
-       "cond": 0.318
+       "cond": 0.304
       }
      ],
      "pos_mix": {
-      "QB": 0.983,
-      "TE": 0.008,
+      "QB": 0.982,
+      "TE": 0.009,
       "RB": 0.007,
-      "WR": 0.002
+      "WR": 0.003
      }
     },
     {
@@ -2825,32 +2814,32 @@
       {
        "player": "Mark Andrews",
        "pos": "TE",
-       "rate": 0.785,
-       "cond": 0.785
+       "rate": 0.76,
+       "cond": 0.76
       },
       {
        "player": "Alec Pierce",
        "pos": "WR",
-       "rate": 0.148,
-       "cond": 0.689
+       "rate": 0.155,
+       "cond": 0.644
       },
       {
        "player": "Kyle Monangai",
        "pos": "RB",
-       "rate": 0.018,
-       "cond": 0.27
+       "rate": 0.034,
+       "cond": 0.398
       },
       {
        "player": "J.K. Dobbins",
        "pos": "RB",
-       "rate": 0.013,
-       "cond": 0.26
+       "rate": 0.014,
+       "cond": 0.273
       }
      ],
      "pos_mix": {
-      "TE": 0.801,
-      "WR": 0.153,
-      "RB": 0.047
+      "TE": 0.775,
+      "WR": 0.158,
+      "RB": 0.067
      }
     },
     {
@@ -2860,31 +2849,31 @@
       {
        "player": "MarShawn Lloyd",
        "pos": "RB",
-       "rate": 0.431,
-       "cond": 0.431
+       "rate": 0.439,
+       "cond": 0.439
       },
       {
        "player": "Josh Downs",
        "pos": "WR",
-       "rate": 0.169,
-       "cond": 0.296
+       "rate": 0.162,
+       "cond": 0.289
       },
       {
        "player": "Mark Andrews",
        "pos": "TE",
-       "rate": 0.126,
-       "cond": 0.314
+       "rate": 0.124,
+       "cond": 0.311
       },
       {
        "player": "Kenny Gainwell",
        "pos": "RB",
        "rate": 0.112,
-       "cond": 0.408
+       "cond": 0.407
       }
      ],
      "pos_mix": {
-      "RB": 0.647,
-      "WR": 0.185,
+      "RB": 0.655,
+      "WR": 0.178,
       "TE": 0.167
      }
     },
@@ -2895,32 +2884,32 @@
       {
        "player": "Khalil Shakir",
        "pos": "WR",
-       "rate": 0.552,
-       "cond": 0.552
+       "rate": 0.556,
+       "cond": 0.556
       },
       {
        "player": "MarShawn Lloyd",
        "pos": "RB",
-       "rate": 0.317,
-       "cond": 0.707
+       "rate": 0.311,
+       "cond": 0.7
       },
       {
        "player": "Jalen Coker",
        "pos": "WR",
-       "rate": 0.041,
-       "cond": 0.315
+       "rate": 0.039,
+       "cond": 0.29
       },
       {
        "player": "Wan'Dale Robinson",
        "pos": "WR",
-       "rate": 0.035,
-       "cond": 0.393
+       "rate": 0.036,
+       "cond": 0.38
       }
      ],
      "pos_mix": {
-      "WR": 0.679,
-      "RB": 0.317,
-      "TE": 0.004
+      "WR": 0.684,
+      "RB": 0.311,
+      "TE": 0.005
      }
     },
     {
@@ -2930,31 +2919,31 @@
       {
        "player": "Rashid Shaheed",
        "pos": "WR",
-       "rate": 0.253,
-       "cond": 0.253
+       "rate": 0.255,
+       "cond": 0.255
       },
       {
        "player": "Jalen Coker",
        "pos": "WR",
-       "rate": 0.248,
-       "cond": 0.332
+       "rate": 0.253,
+       "cond": 0.34
       },
       {
        "player": "Tyjae Spears",
        "pos": "RB",
-       "rate": 0.241,
-       "cond": 0.482
+       "rate": 0.235,
+       "cond": 0.478
       },
       {
        "player": "Chris Rodriguez Jr.",
        "pos": "RB",
-       "rate": 0.092,
-       "cond": 0.356
+       "rate": 0.094,
+       "cond": 0.366
       }
      ],
      "pos_mix": {
-      "WR": 0.625,
-      "RB": 0.375
+      "WR": 0.626,
+      "RB": 0.374
      }
     },
     {
@@ -2998,26 +2987,26 @@
       {
        "player": "Will Reichard",
        "pos": "K",
-       "rate": 0.896,
-       "cond": 0.896
+       "rate": 0.893,
+       "cond": 0.893
       },
       {
        "player": "Chris Boswell",
        "pos": "K",
-       "rate": 0.053,
-       "cond": 0.513
+       "rate": 0.056,
+       "cond": 0.522
       },
       {
        "player": "Brandon McManus",
        "pos": "K",
-       "rate": 0.026,
-       "cond": 0.513
+       "rate": 0.027,
+       "cond": 0.532
       },
       {
        "player": "Cam Little",
        "pos": "K",
        "rate": 0.021,
-       "cond": 0.865
+       "cond": 0.861
       }
      ],
      "pos_mix": {
@@ -3032,31 +3021,31 @@
       {
        "player": "Tyrone Tracy Jr.",
        "pos": "RB",
-       "rate": 0.426,
-       "cond": 0.426
+       "rate": 0.422,
+       "cond": 0.422
       },
       {
        "player": "Denzel Boston",
        "pos": "WR",
-       "rate": 0.32,
-       "cond": 0.557
+       "rate": 0.321,
+       "cond": 0.555
       },
       {
        "player": "Tyjae Spears",
        "pos": "RB",
-       "rate": 0.187,
-       "cond": 0.735
+       "rate": 0.19,
+       "cond": 0.738
       },
       {
        "player": "Malik Washington",
        "pos": "WR",
-       "rate": 0.047,
-       "cond": 0.693
+       "rate": 0.043,
+       "cond": 0.644
       }
      ],
      "pos_mix": {
-      "RB": 0.613,
-      "WR": 0.387
+      "RB": 0.612,
+      "WR": 0.388
      }
     }
    ]
